@@ -1,0 +1,20 @@
+{
+  "name": "smart-router",
+  "displayName": "Smart Router — Turn-0 Execution & Command Router",
+  "version": "1.0.0",
+  "description": "Pre-flight Turn-0 execution router for Google Antigravity: triages non-trivial tasks across Direct execution, Subagents, Dynamic Workflows, Swarm (with quota confirmation), native modes (/boost, /teamwork, /plan, /grill-me, /goal), Automation vs Schedule, and session hygiene.",
+  "author": {
+    "name": "Bao Minh Nguyen",
+    "url": "https://github.com/iannwendy"
+  },
+  "homepage": "https://github.com/iannwendy/antigravity-smart-router",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/iannwendy/antigravity-smart-router.git"
+  },
+  "suggestedPrompts": [
+    "Route this task and tell me whether to run Direct, Subagents, run_workflow, Swarm, /boost, or /teamwork",
+    "Audit all modules in parallel and produce a structured JSON report",
+    "Set up a persistent weekly Monday 9 AM automation to summarize stale pull requests"
+  ]
+}
